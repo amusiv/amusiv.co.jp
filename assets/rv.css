@@ -1,0 +1,79 @@
+
+.rv .rv-cover img { display: block; width: 100%; height: auto; image-rendering: auto; border: 2px solid var(--ink); }
+.rv .rv-cover figcaption { margin: 8px 0 0; font-size: var(--fs-note); font-weight: 500; color: var(--sub); }
+.rv .tag { background: var(--yellow); padding: 6px 10px 5px; }
+
+.rv-facts { margin: 28px 0 0; border-top: 2px solid var(--ink); }
+.rv-facts > div { display: grid; grid-template-columns: 8em 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.rv-facts dt { font-size: var(--fs-cap); font-weight: 700; color: var(--sub); line-height: 1.7; }
+.rv-facts dd { margin: 0; font-size: var(--fs-body); font-weight: 500; line-height: 1.6; }
+.rv-facts dd small { display: block; font-size: var(--fs-note); font-weight: 500; color: var(--sub); }
+.rv-facts a { color: inherit; }
+
+.rv-h3 { display: flex; align-items: center; gap: 12px; margin: 48px 0 12px; font-size: 24px; font-weight: 800; line-height: 1.4; }
+.rv-h3 .n { display: inline-grid; place-items: center; width: 38px; height: 38px; flex: none; background: var(--accent); color: #fff; font-family: var(--num); font-weight: 800; font-size: 22px; line-height: 1; }
+
+.rv-fig { margin: 20px 0 28px; }
+.rv-fig img, .rv-fig video, .rv-pair img { display: block; width: 100%; height: auto; image-rendering: auto; border: 2px solid var(--ink); background: #1b1b2a; }
+.rv-fig figcaption, .rv-pair figcaption { margin-top: 8px; font-size: var(--fs-note); color: var(--sub); line-height: 1.6; }
+.rv-narrow img { max-width: 660px; }
+.rv-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; margin: 20px 0 28px; }
+.rv-pair figure { margin: 0; }
+@media (max-width: 600px) { .rv-pair { grid-template-columns: 1fr; gap: 16px; } }
+
+.rv-steps { list-style: none; counter-reset: s; margin: 20px 0 24px; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
+.rv-steps li { counter-increment: s; display: flex; align-items: baseline; gap: 14px; padding: 10px 4px; border-bottom: 1px solid var(--line); font-weight: 500; line-height: 1.6; }
+.rv-steps li::before { content: counter(s); font-family: var(--num); font-weight: 800; font-size: 22px; line-height: 1; color: var(--sub); }
+
+.rv-verdict { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 32px 0; }
+.rv-verdict > div { padding: 18px 20px 20px; border-top: 6px solid; }
+
+.rv-verdict .good { border-color: #2e9e5b; background: color-mix(in srgb, #2e9e5b 10%, var(--paper)); }
+.rv-verdict .bad { border-color: #e2731a; background: color-mix(in srgb, #e2731a 11%, var(--paper)); }
+.rv-verdict .good .h { color: #1f7a44; }
+.rv-verdict .bad .h { color: #b5560c; }
+.rv-verdict .h::before { margin-right: 6px; font-weight: 900; }
+.rv-verdict .good .h::before { content: "○"; }
+.rv-verdict .bad .h::before { content: "△"; }
+.rv-verdict .h { margin: 0 0 8px; font-size: 16px; font-weight: 800; letter-spacing: .04em; }
+.rv-verdict .who .h { color: var(--ink); }
+.rv-verdict p:not(.h) { margin: 0; font-size: 16px; line-height: 1.8; font-weight: 500; }
+@media (max-width: 760px) { .rv-verdict { grid-template-columns: 1fr; } }
+
+.rv-who { margin: 44px 0 12px; font-size: 30px; font-weight: 800; line-height: 1.4; }
+.rv-cta-card { display: grid; grid-template-columns: 260px 1fr; gap: 24px; align-items: center; margin: 32px 0 0; padding: 18px; border: 2px solid var(--ink); background: var(--paper); box-shadow: 6px 6px 0 var(--ink); color: inherit; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.rv-cta-card img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); }
+.rv-cta-card .body { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.rv-cta-card .k { background: var(--yellow); padding: 3px 8px 2px; font-size: var(--fs-cap); font-weight: 800; }
+.rv-cta-card .t { font-family: var(--num); font-size: 34px; font-weight: 800; line-height: 1.05; letter-spacing: .01em; }
+.rv-cta-card .s { font-size: var(--fs-cap); color: var(--sub); line-height: 1.6; }
+.rv-cta-card .btn { margin-top: 8px; display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; background: var(--accent); color: #fff; font-weight: 900; font-size: 17px; line-height: 1.2; border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.rv-cta-card:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--ink); }
+@media (max-width: 600px) { .rv-cta-card { grid-template-columns: 1fr; gap: 14px; padding: 14px; box-shadow: 4px 4px 0 var(--ink); } .rv-cta-card .btn { align-self: stretch; justify-content: center; } }
+.rv-cta .btn { display: inline-block; padding: 14px 22px; background: var(--ink); color: var(--paper); font-weight: 800; text-decoration: none; line-height: 1.3; }
+.rv-cta .btn:hover { background: var(--accent); }
+
+.rv-about { border: 1px solid var(--line); padding: 18px 20px; background: color-mix(in srgb, var(--ink) 3%, var(--paper)); }
+.rv-about .h { margin: 0 0 6px; font-size: var(--fs-cap); font-weight: 800; }
+.rv-about ul { margin: 0; padding-left: 1.2em; }
+.rv-about li { font-size: var(--fs-note); line-height: 1.8; color: var(--sub); }
+.rv .sec h2 .no::after { content: "/ 05"; }
+.rv h1 .nb:first-child { margin-left: -.5em; }
+
+.rv .hero .in > figure.cover.rv-cover { max-width: none; }
+@media (min-width: 1100px) { .rv .hero .in { grid-template-columns: minmax(var(--pad), 1fr) minmax(0, 520px) 40px minmax(0, 560px) minmax(var(--pad), 1fr); } }
+.rv-video.mob { display: none; }
+
+.rv .rv-punch { margin: 28px 0 24px; font-family: "Shippori Mincho", serif; font-weight: 600; font-size: clamp(28px, 3.8vw, 38px); line-height: 1.25; letter-spacing: .04em; word-break: auto-phrase; text-wrap: balance; }
+.rv .nw { white-space: nowrap; }
+@media (max-width: 380px) { .rv .sec h2 { font-size: 24px; } }
+@media (max-width: 400px) { .rv .rv-punch { font-size: 26px; } }
+
+.rv .rv-shout { font-size: 1.4em; font-weight: 900; line-height: 1.3; letter-spacing: -.02em; font-feature-settings: "palt"; font-style: oblique 12deg; }
+.rv .rv-goof { font-family: "M PLUS Rounded 1c", var(--jp); font-weight: 800; font-size: 1.08em; }
+.rv .rv-danger { font-family: "Zen Antique", var(--jp); color: #e60012; font-weight: 400; font-size: 1.4em; }
+.rv .rv-sus { color: var(--accent); font-weight: 800; }
+.rv .rv-big { font-size: 1.2em; font-weight: 800; }
+@media (min-width: 768px) { .rv .sec h2.rv-h2-long { font-size: 27px; } }
+
+.rv main :is(p, li, figcaption, dd, h1) { word-break: auto-phrase; text-wrap: pretty; }@media (max-width: 600px) { .rv-video.dsk { display: none; } .rv-video.mob { display: block; } }

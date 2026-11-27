@@ -102,3 +102,11 @@
   .chips span { width: 100%; }
   .chips label:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
+
+.rq-side { position: static; grid-template-columns: minmax(0, 1fr); }
+.rq-past { min-width: 0; }
+.rq-past .carousel { grid-auto-columns: 100%; }
+.rq-past .cbtn { top: calc(50% - 40px); }
+.rq-past .cbtn.prev { left: -20px; }
+.rq-past .cbtn.next { right: -20px; }
+@media (max-width: 600px) { .rq-past .carousel { grid-auto-columns: 86%; } }

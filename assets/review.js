@@ -53,3 +53,13 @@
       });
   });
 })();
+
+// 11-27 これまでのレビューの横送り（トップの .cwrap と同じ動き）
+document.querySelectorAll('.cwrap').forEach(function (wrap) {
+  var track = wrap.querySelector('.carousel'); if (!track) return;
+  var btns = wrap.querySelectorAll('.cbtn');
+  function step() { var card = track.firstElementChild; var gap = parseFloat(getComputedStyle(track).columnGap) || 0; return card ? card.getBoundingClientRect().width + gap : track.clientWidth; }
+  function update() { var max = track.scrollWidth - track.clientWidth - 2; btns[0].disabled = track.scrollLeft <= 2; btns[1].disabled = track.scrollLeft >= max; }
+  btns.forEach(function (b) { b.addEventListener('click', function () { track.scrollBy({ left: step() * Number(b.dataset.dir), behavior: 'smooth' }); }); });
+  track.addEventListener('scroll', update, { passive: true }); window.addEventListener('resize', update); update();
+});

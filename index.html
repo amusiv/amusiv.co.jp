@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&family=IBM+Plex+Mono:wght@600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Noto+Sans+JP:wght@700;900&display=swap">
-<link rel="stylesheet" href="assets/top.css?v=r1106c">
+<link rel="stylesheet" href="assets/top.css?v=r1127a">
 <link rel="stylesheet" href="assets/kv.css?v=a1030s">
 <link rel="stylesheet" href="assets/kv_time.css?v=a1030q">
 <link rel="stylesheet" href="assets/kv_theme_white.css?v=151dbef2">
@@ -192,6 +192,40 @@
   <section class="reviews sec gutter" id="reviews">
     <div class="inner">
       <div class="sec-head"><h2><span class="nw">インディーゲーム</span> <span class="nw">レビュー</span></h2><span class="en">REVIEWS</span></div>
+      <div class="cwrap rvlist">
+        <button class="cbtn prev" type="button" data-dir="-1" aria-label="前のレビュー">←</button>
+        <div class="carousel" id="reviewlist" tabindex="0" aria-label="レビューの一覧（横にスワイプ）">
+      <a class="rcard" href="reviews/001/">
+        <div class="pic">
+          <img src="reviews/001/img/kv.webp" alt="『Heal Me Faster』レビュー" width="600" height="337" loading="lazy">
+        </div>
+        <div class="txt">
+          <div><span class="cat">INDIE REVIEW</span><time class="date" datetime="2026-11-27">2026.11.27</time></div>
+          <h3><span class="nw">『Heal Me Faster』</span>レビュー</h3>
+          <p>シンプルなヒーラー体験のゲームかと思いきや、拠点を育てる楽しさまで詰まっていた。いろいろなゲームの「良いとこどり」をした一本。</p>
+        </div>
+      </a>
+      <div class="rcard is-soon" aria-disabled="true">
+        <div class="pic ph ph-c"><span>COMING SOON</span></div>
+        <div class="txt">
+          <div><span class="cat">INDIE REVIEW</span><span class="date">COMING SOON</span></div>
+        </div>
+      </div>
+      <div class="rcard is-soon" aria-disabled="true">
+        <div class="pic ph ph-a"><span>COMING SOON</span></div>
+        <div class="txt">
+          <div><span class="cat">INDIE REVIEW</span><span class="date">COMING SOON</span></div>
+        </div>
+      </div>
+      <div class="rcard is-soon" aria-disabled="true">
+        <div class="pic ph ph-b"><span>COMING SOON</span></div>
+        <div class="txt">
+          <div><span class="cat">INDIE REVIEW</span><span class="date">COMING SOON</span></div>
+        </div>
+      </div>
+        </div>
+        <button class="cbtn next" type="button" data-dir="1" aria-label="次のレビュー">→</button>
+      </div>
       <div class="rvwrap">
         <picture class="rvpic">
           <source srcset="assets/img/review_card.webp" type="image/webp">
@@ -211,7 +245,6 @@
           </div>
         </div>
       </div>
-      <!-- レビューを公開したら、ここに .rvlist（記事カードの列）を足す -->
     </div>
   </section>
 
