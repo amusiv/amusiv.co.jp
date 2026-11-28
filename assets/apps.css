@@ -1,0 +1,65 @@
+
+.ap-page { padding-block: clamp(28px, 5vw, 56px) clamp(56px, 8vw, 96px); }
+.ap-col { max-width: 1240px; margin: 0 auto; }
+.ap-col > * { max-width: 880px; }
+
+
+.ap-app { display: flex; align-items: center; gap: 16px; }
+.ap-app img { width: 72px; height: 72px; border-radius: 16px; border: 2px solid var(--rule); flex: none; }
+.ap-kind { margin: 0 0 2px; font-size: 13px; font-weight: 700; color: var(--sub); line-height: 1.5; }
+.ap-name { display: block; margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(24px, 3.2vw, 32px); line-height: 1.3; text-decoration: none; font-feature-settings: "palt"; }
+.ap-name.is-sub { font-size: 20px; }
+
+
+.ap-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 clamp(32px, 5vw, 48px); padding-bottom: 24px; border-bottom: 2px solid var(--rule); }
+.ap-tabs a { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 44px; padding: 6px 16px; border: 2px solid var(--ink); font-size: 14px; font-weight: 700; line-height: 1.4; text-decoration: none; word-break: keep-all; }
+.ap-tabs a:hover { background: var(--yellow); }
+.ap-tabs a[aria-current="page"] { background: var(--ink); color: var(--paper); }
+
+
+.ap-doc { line-break: strict; }
+.ap-doc h1 { font-family: var(--display); font-weight: 400; font-size: clamp(24px, 3.2vw, 34px); line-height: 1.35; margin: 0 0 24px; font-feature-settings: "palt"; }
+.ap-doc h2 { font-family: var(--display); font-weight: 400; font-size: 20px; line-height: 1.5; margin: 48px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--rule); scroll-margin-top: 80px; }
+.ap-doc h2:first-child { margin-top: 0; }
+.ap-doc p, .ap-doc li, .ap-doc td, .ap-doc th { text-wrap: pretty; }
+.ap-doc p { margin: 0 0 16px; }
+.ap-doc a { color: var(--blue); overflow-wrap: anywhere; }
+.ap-doc ol, .ap-doc ul { margin: 0 0 16px; padding-left: 1.7em; }
+.ap-doc li { margin-bottom: 8px; }
+.ap-doc li > ol, .ap-doc li > ul { margin: 8px 0 0; }
+
+@counter-style ap-paren { system: extends decimal; prefix: "（"; suffix: "） "; }
+.ap-doc ol ol { list-style: ap-paren; padding-left: 2.6em; }
+.ap-doc .enacted { margin-top: 48px; color: var(--sub); }
+.ap-mail { font-family: var(--mono); font-size: 18px; }
+.ap-doc .ap-mail a { color: inherit; }
+.ap-doc .ap-store { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 20px; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none; }
+
+
+.ap-doc table { width: 100%; border-collapse: collapse; margin: 0 0 24px; border: 2px solid var(--rule); font-size: 14.5px; line-height: 1.7; }
+.ap-doc th, .ap-doc td { border: 1px solid color-mix(in srgb, var(--ink) 30%, var(--paper)); padding: 10px 12px; text-align: left; vertical-align: top; }
+.ap-doc th { background: color-mix(in srgb, var(--ink) 7%, var(--paper)); }
+.ap-doc thead th { border-bottom: 2px solid var(--rule); white-space: nowrap; }
+.ap-doc table.pair tbody th { width: 30%; }
+
+.ap-doc table.pair thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.ap-doc table.multi { table-layout: fixed; }
+.ap-doc table.multi thead th:first-child { width: 24%; }
+
+
+@media (max-width: 720px) {
+  .ap-tabs { display: grid; grid-template-columns: 1fr 1fr; }
+  .ap-doc table, .ap-doc tbody, .ap-doc tr, .ap-doc tbody th, .ap-doc td { display: block; width: auto; }
+  .ap-doc table.pair tbody th { width: auto; }
+  .ap-doc table { border: 0; }
+  .ap-doc thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ap-doc tr { border: 2px solid var(--rule); margin-bottom: 12px; }
+  .ap-doc th, .ap-doc td { border: 0; }
+  .ap-doc td + td { border-top: 1px solid color-mix(in srgb, var(--ink) 30%, var(--paper)); }
+  .ap-doc table.multi td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--sub); }
+}
+@media (max-width: 480px) {
+  .ap-app img { width: 60px; height: 60px; border-radius: 14px; }
+  .ap-tabs a { padding: 6px 8px; font-size: 13px; }
+}
