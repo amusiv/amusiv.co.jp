@@ -72,7 +72,7 @@
 <tr><th scope="row">AI 機能で送る情報：アンケートの設問文と選択肢、応募する懸賞の名前と主催者名、年齢、性別、都道府県、職業、未婚・既婚、アンケート用のメモ</th><td data-label="いつ">利用者が AI 機能に同意し、「AIでまとめて入力」を押したとき</td><td data-label="使う目的">アンケートの回答を作るため</td><td data-label="保存">当社のサーバーには保存しません。回答を作るために、下の「4.」の AI 事業者に送ります</td></tr>
 <tr><th scope="row">応募フォームの欄の名前や説明、欄のまわりの文字（100字まで）、欄の位置を示す情報、フォームのあるサイトのドメイン（欄に入力された値は含みません）</th><td data-label="いつ">利用者が入力補助を許可したサイトで、入力補助または AI 機能を使うとき</td><td data-label="使う目的">欄に何を入れるかを見分けるため</td><td data-label="保存">当社のサーバーには保存しません。欄の名前や説明と、欄のまわりの文字は、見分けのために、下の「4.」の AI 事業者に送ります</td></tr>
 <tr><th scope="row">通信元の IP アドレスと利用回数</th><td data-label="いつ">本アプリが当社のサーバーと通信したとき</td><td data-label="使う目的">利用回数の上限の管理と、不正な利用を防ぐため</td><td data-label="保存">当社のサーバー（データベース）に記録します</td></tr>
-<tr><th scope="row">「応募した」の印を付けた・外した懸賞の番号</th><td data-label="いつ">利用者が懸賞に「応募した」の印を付けたとき、外したとき</td><td data-label="使う目的">懸賞ごとの応募した人の数を数え、「みんなに人気の懸賞」の並び順を決めるため</td><td data-label="保存">当社のサーバーに、懸賞ごとの数だけを記録します。誰が印を付けたかは記録しません</td></tr>
+<tr><th scope="row">「応募した」の印を付けた・外した懸賞の番号</th><td data-label="いつ">利用者が懸賞に「応募した」の印を付けたとき、外したとき</td><td data-label="使う目的">懸賞ごとの応募した人の数を数え、人気順の並びを決めるため</td><td data-label="保存">当社のサーバーに、懸賞ごとの数だけを記録します。誰が印を付けたかは記録しません</td></tr>
 <tr><th scope="row">端末ごとの番号（本アプリが作る無作為の番号）、その持ち主を確かめるための端末の鍵、ポイントの増減の記録</th><td data-label="いつ">ポイントを買ったとき、使ったとき、残高や履歴を見たとき、懸賞の採用でポイントを受け取ったとき、友達招待を使ったとき、動画広告を見てポイントを受け取ったとき、ポイントを引き継いだとき</td><td data-label="使う目的">ポイントの残高と履歴を管理するため。友達招待のため（招待コードと、招待した方・招待された方の番号を記録します）。引き継ぎのため（引き継ぎ元と引き継ぎ先の番号を記録します。引き継ぎコードそのものは記録しません）</td><td data-label="保存">当社のサーバーに記録します。端末の鍵は、元に戻せない形に変えて記録します。番号から利用者の氏名などは分かりません</td></tr>
 <tr><th scope="row">動画広告を最後まで見た記録（端末ごとの番号、広告の視聴ごとの番号）</th><td data-label="いつ">動画広告を最後まで見たとき（広告事業者の Google から当社のサーバーに届きます）</td><td data-label="使う目的">広告を見て AI 機能を使えるようにするため、または、ポイントを付けるため</td><td data-label="保存">当社のサーバーに記録します</td></tr>
 <tr><th scope="row">懸賞の情報提供で知らせた情報：ページの URL、懸賞名、締切と、端末ごとの番号</th><td data-label="いつ">利用者が懸賞の情報を当社に知らせたとき</td><td data-label="使う目的">本アプリへの掲載を検討し、掲載するため。採用したときに、知らせた方へポイントを付与し、採用の状況をお知らせするため</td><td data-label="保存">当社のサーバーに記録します。氏名などの基本設定は記録しません</td></tr>
@@ -94,7 +94,7 @@
 <h2 id="sec-5">4の2. 本アプリから外部の事業者に送られる情報</h2>
 <p>本アプリには、動画広告とポイントの購入のために、次の事業者のプログラムが組み込まれており、利用者の端末から各事業者に情報が送られます。</p>
 <table class="multi"><thead><tr><th scope="col">送り先</th><th scope="col">送られる情報</th><th scope="col">目的</th><th scope="col">各事業者の方針</th></tr></thead><tbody>
-<tr><th scope="row">Google LLC（Google AdMob、アメリカ合衆国）</th><td data-label="送られる情報">端末の種類、OS、IP アドレス、広告の表示と視聴の状況、端末ごとの番号（視聴の確認のため）</td><td data-label="目的">動画広告を表示し、視聴を確認するため。不正な利用を防ぐため</td><td data-label="各事業者の方針"><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></td></tr>
+<tr><th scope="row">Google LLC（Google AdMob、アメリカ合衆国）</th><td data-label="送られる情報">端末の種類、OS、IP アドレス（おおよその場所の推定を含みます）、広告の部品が使う端末の識別子、広告の表示と視聴の状況、クラッシュと性能の記録、端末ごとの番号（視聴の確認のため）</td><td data-label="目的">動画広告を表示し、視聴を確認するため。広告の部品の動きを分析し、不正な利用を防ぐため</td><td data-label="各事業者の方針"><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></td></tr>
 <tr><th scope="row">RevenueCat, Inc.（アメリカ合衆国）</th><td data-label="送られる情報">端末ごとの番号、購入した商品と取引の番号、端末の種類、OS</td><td data-label="目的">ポイントの購入を確かめ、当社のサーバーに知らせるため</td><td data-label="各事業者の方針"><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">https://www.revenuecat.com/privacy</a></td></tr>
 </tbody></table>
 <p>購入の決済は、Apple が行います。当社は、クレジットカードの番号などの支払いの情報を受け取りません。</p>
